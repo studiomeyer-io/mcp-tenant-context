@@ -1,5 +1,7 @@
 <!-- studiomeyer-mcp-stack-banner:start -->
-> **Part of the [StudioMeyer MCP Stack](https://studiomeyer.io)** — Built in Mallorca 🌴 · ⭐ if you use it
+> **[More than memory. A brain for your AI.](https://studiomeyer.io)** · [studiomeyer.io](https://studiomeyer.io)
+>
+> Connects the dots. Learns from mistakes. Catches contradictions.
 <!-- studiomeyer-mcp-stack-banner:end -->
 
 # mcp-tenant-context
@@ -31,7 +33,6 @@ stars. So this repo is small. Judge it by the code. If it helps you, a star, a
 test, or an issue helps us. If you build something with it, tell us at
 hello@studiomeyer.io — that genuinely makes our day.
 
-From a small studio in Palma de Mallorca.
 
 ## Why this exists
 
